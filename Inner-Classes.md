@@ -21,6 +21,7 @@ Invocation of Member Inner class
 2.	From outside the class
 Example of member inner class that is invoked inside a class
 In this example, we are invoking the method of member inner class from the display method of Outer class.
+
 	```` class TestMemberOuter1{  
 	 private int data=30;  
 	 class Inner{  
