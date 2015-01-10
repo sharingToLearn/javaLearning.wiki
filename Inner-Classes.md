@@ -146,6 +146,8 @@ Rules for Local Inner class
 1) Local inner class cannot be invoked from outside the method.
 2) Local inner class cannot access non-final local variable.
 Program of accessing non-final local variable in local inner class
+
+
 	class localInner2{  
 	 private int data=30;//instance variable  
 	 void display(){  
@@ -164,6 +166,8 @@ Program of accessing non-final local variable in local inner class
 
 
 Program of accessing final local variable in local inner class
+
+
 	class localInner3{  
 	 private int data=30;//instance variable  
 	 void display(){  
