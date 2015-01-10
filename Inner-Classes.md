@@ -23,9 +23,9 @@ Example of member inner class that is invoked inside a class
 In this example, we are invoking the method of member inner class from the display method of Outer class.
 
          class TestMemberOuter1{  
-	 private int data=30;  
-	 class Inner{  
-	  void msg(){System.out.println("data is "+data);}  
+	    private int data=30;  
+	    class Inner{  
+	    void msg(){System.out.println("data is "+data);}  
 	 }  
 	   
 	 void display(){  
@@ -40,22 +40,26 @@ In this example, we are invoking the method of member inner class from the displ
 
 Example of member inner class that is invoked outside a class
 In this example, we are invoking the msg() method of Inner class from outside the outer class i.e. Test class. 
-1.	<b><i>//Program of member inner class that is invoked outside a class</i></b>  
-2.	  
-3.	class Outer{  
-4.	  private int data=30;  
-5.	  class Inner{  
-6.	   void msg(){System.out.println("data is"+data);}  
-7.	  }  
-8.	}  
-9.	  
-10.	class TestMemberInner{  
-11.	 public static void main(String args[]){  
-12.	  Outer obj=new Outer();  
-13.	  Outer.Inner in=obj.new Inner();  
-14.	  in.msg();  
-15.	  }  
-16.	}  
+
+
+	<b><i>//Program of member inner class that is invoked outside a class</i></b>  
+	  
+	class Outer{  
+	  private int data=30;  
+	  class Inner{  
+	   void msg(){System.out.println("data is"+data);}  
+	  }  
+	}  
+	  
+	class TestMemberInner{  
+	 public static void main(String args[]){  
+	  Outer obj=new Outer();  
+	  Outer.Inner in=obj.new Inner();  
+	  in.msg();  
+	  }  
+	}  
+
+
 
 2)Annonymous inner class
 A class that have no name is known as annomymous inner class.
