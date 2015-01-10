@@ -183,6 +183,8 @@ Program of accessing final local variable in local inner class
 	  obj.display();  
 	 }  
 	}  
+
+
 4)static nested class
 A static class that is created inside a class is known as static nested class. It cannot access the non-static members.
 •	It can access static data members of outer class including private.
