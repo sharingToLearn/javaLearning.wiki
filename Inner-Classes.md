@@ -21,21 +21,21 @@ Invocation of Member Inner class
 2.	From outside the class
 Example of member inner class that is invoked inside a class
 In this example, we are invoking the method of member inner class from the display method of Outer class.
-1.	class TestMemberOuter1{  
-2.	 private int data=30;  
-3.	 class Inner{  
-4.	  void msg(){System.out.println("data is "+data);}  
-5.	 }  
-6.	   
-7.	 void display(){  
-8.	  Inner in=new Inner();  
-9.	  in.msg();  
-10.	 }  
-11.	 public static void main(String args[]){  
-12.	  TestMemberOuter1 obj=new TestMemberOuter1();  
-13.	  obj.display();  
-14.	 }  
-15.	}  
+	```` java class TestMemberOuter1{  
+	 private int data=30;  
+	 class Inner{  
+	  void msg(){System.out.println("data is "+data);}  
+	 }  
+	   
+	 void display(){  
+	  Inner in=new Inner();  
+	  in.msg();  
+	 }  
+	 public static void main(String args[]){  
+	  TestMemberOuter1 obj=new TestMemberOuter1();  
+	  obj.display();  
+	 }  
+	} ```` 
 Example of member inner class that is invoked outside a class
 In this example, we are invoking the msg() method of Inner class from outside the outer class i.e. Test class. 
 1.	<b><i>//Program of member inner class that is invoked outside a class</i></b>  
