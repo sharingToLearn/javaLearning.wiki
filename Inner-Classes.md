@@ -126,7 +126,7 @@ A class that is created inside a method is known as local inner class. If you wa
 Program of local inner class
 
 
-	````public class LocalInner1{  
+	```` java public class LocalInner1{  
 	 private int data=30;//instance variable  
 	 void display(){  
 	  class Local{  
@@ -139,7 +139,7 @@ Program of local inner class
 	  localInner1 obj=new localInner1();  
 	  obj.display();  
 	 }  
-	}  
+	}  ````
 
 Rule: Local variable can't be private, public or protected.
 Rules for Local Inner class
