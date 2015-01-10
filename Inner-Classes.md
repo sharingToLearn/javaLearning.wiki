@@ -95,18 +95,17 @@ What happens behind this code?
 2.	An object of Annonymous class is created that is reffered by p reference variable of Person type. As you know well that Parent class reference variable can refer the object of Child class.
 Program of annonymous inner class by interface
 	
-       interface Eatable{  
-	 void eat();  
-	}  
+            interface Eatable{  
+	       void eat();  
+	            }  
 	  
 	class TestAnnonymousInner1{  
-	 public static void main(String args[]){  
-	   
-	 Eatable e=new Eatable(){  
-	  public void eat(){System.out.println("nice fruits");}  
-	 };  
-	 e.eat();  
-	 }  
+	 public static void main(String args[]){	   
+	      Eatable e=new Eatable(){  
+	      public void eat(){System.out.println("nice fruits");}  
+	       };  
+	      e.eat();  
+	    }  
 	}  
 
 What does the compiler for annonymous inner class created by interface
@@ -114,8 +113,7 @@ It performs two main tasks behind this code:
 
 	  Eatable p=new Eatable(){  
 	  void eat(){System.out.println("nice fruits");}  
-	  };  
-	  
+	  };   
 	 }  
 	}  
 
