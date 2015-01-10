@@ -125,7 +125,7 @@ It performs two main tasks behind this code:
 A class that is created inside a method is known as local inner class. If you want to invoke the methods of local inner class, you must instantiate this class inside the method.
 Program of local inner class
 
-	public class localInner1{  
+	public class LocalInner1{  
 	 private int data=30;//instance variable  
 	 void display(){  
 	  class Local{  
