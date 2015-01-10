@@ -126,17 +126,18 @@ A class that is created inside a method is known as local inner class. If you wa
 Program of local inner class
 
 
-	```` java public class LocalInner1{  
+	```` java public 
+         class LocalInner1{  
 	 private int data=30;//instance variable  
-	 void display(){  
-	  class Local{  
-	   void msg(){System.out.println(data);}  
+	   void display(){  
+	    class Local{  
+	     void msg(){System.out.println(data);}  
 	  }  
 	  Local l=new Local();  
 	  l.msg();  
 	 }  
 	 public static void main(String args[]){  
-	  localInner1 obj=new localInner1();  
+	 localInner1 obj=new localInner1();  
 	  obj.display();  
 	 }  
 	}  ````
