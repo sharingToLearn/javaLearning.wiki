@@ -67,137 +67,153 @@ Annonymous class can be created by:
 1.	Class (may be abstract class also).
 2.	Interface
 Program of annonymous inner class by abstract class
-1.	abstract class Person{  
-2.	  abstract void eat();  
-3.	}  
-4.	  
-5.	class TestAnnonymousInner{  
-6.	 public static void main(String args[]){  
-7.	  Person p=new Person(){  
-8.	  void eat(){System.out.println("nice fruits");}  
-9.	  };  
-10.	  
-11.	  p.eat();  
-12.	 }  
-13.	}
+
+	abstract class Person{  
+	  abstract void eat();  
+	}  
+	  
+	class TestAnnonymousInner{  
+	 public static void main(String args[]){  
+	  Person p=new Person(){  
+	  void eat(){System.out.println("nice fruits");}  
+	  };  
+	  
+	  p.eat();  
+	 }  
+	}
 
 What happens behind this code?
-1.	  Person p=new Person(){  
-2.	  void eat(){System.out.println("nice fruits");}  
-3.	  };  
-4.	  
-5.	 }  
-6.	}  
+
+	  Person p=new Person(){  
+	  void eat(){System.out.println("nice fruits");}  
+	  };  
+	  
+	 }  
+	}  
+
 1.	A class is created but its name is decided by the compiler which extends the Person class and provides the implementation of the eat() method.
 2.	An object of Annonymous class is created that is reffered by p reference variable of Person type. As you know well that Parent class reference variable can refer the object of Child class.
 Program of annonymous inner class by interface
-1.	interface Eatable{  
-2.	 void eat();  
-3.	}  
-4.	  
-5.	class TestAnnonymousInner1{  
-6.	 public static void main(String args[]){  
-7.	   
-8.	 Eatable e=new Eatable(){  
-9.	  public void eat(){System.out.println("nice fruits");}  
-10.	 };  
-11.	 e.eat();  
-12.	 }  
-13.	}  
+	
+       interface Eatable{  
+	 void eat();  
+	}  
+	  
+	class TestAnnonymousInner1{  
+	 public static void main(String args[]){  
+	   
+	 Eatable e=new Eatable(){  
+	  public void eat(){System.out.println("nice fruits");}  
+	 };  
+	 e.eat();  
+	 }  
+	}  
+
 What does the compiler for annonymous inner class created by interface
 It performs two main tasks behind this code:
-1.	  Eatable p=new Eatable(){  
-2.	  void eat(){System.out.println("nice fruits");}  
-3.	  };  
-4.	  
-5.	 }  
-6.	}  
+
+	  Eatable p=new Eatable(){  
+	  void eat(){System.out.println("nice fruits");}  
+	  };  
+	  
+	 }  
+	}  
+
 1.	A class is created but its name is decided by the compiler which implements the Eatable interface and provides the implementation of the eat() method.
 2.	An object of Annonymous class is created that is reffered by p reference variable of Eatable type. As you know well that Parent class reference variable can refer the object of Child class.
 3)Local inner class
 A class that is created inside a method is known as local inner class. If you want to invoke the methods of local inner class, you must instantiate this class inside the method.
 Program of local inner class
-1.	public class localInner1{  
-2.	 private int data=30;//instance variable  
-3.	 void display(){  
-4.	  class Local{  
-5.	   void msg(){System.out.println(data);}  
-6.	  }  
-7.	  Local l=new Local();  
-8.	  l.msg();  
-9.	 }  
-10.	 public static void main(String args[]){  
-11.	  localInner1 obj=new localInner1();  
-12.	  obj.display();  
-13.	 }  
-14.	}  
+
+	public class localInner1{  
+	 private int data=30;//instance variable  
+	 void display(){  
+	  class Local{  
+	   void msg(){System.out.println(data);}  
+	  }  
+	  Local l=new Local();  
+	  l.msg();  
+	 }  
+	 public static void main(String args[]){  
+	  localInner1 obj=new localInner1();  
+	  obj.display();  
+	 }  
+	}  
+
 Rule: Local variable can't be private, public or protected.
 ________________________________________
 Rules for Local Inner class
 1) Local inner class cannot be invoked from outside the method.
 2) Local inner class cannot access non-final local variable.
 Program of accessing non-final local variable in local inner class
-1.	class localInner2{  
-2.	 private int data=30;//instance variable  
-3.	 void display(){  
-4.	  int value=50;//local variable must be final  
-5.	  class Local{  
-6.	   void msg(){System.out.println(value);}//C.T.Error  
-7.	  }  
-8.	  Local l=new Local();  
-9.	  l.msg();  
-10.	 }  
-11.	 public static void main(String args[]){  
-12.	  localInner2 obj=new localInner2();  
-13.	  obj.display();  
-14.	 }  
-15.	}  
+	class localInner2{  
+	 private int data=30;//instance variable  
+	 void display(){  
+	  int value=50;//local variable must be final  
+	  class Local{  
+	   void msg(){System.out.println(value);}//C.T.Error  
+	  }  
+	  Local l=new Local();  
+	  l.msg();  
+	 }  
+	 public static void main(String args[]){  
+	  localInner2 obj=new localInner2();  
+	  obj.display();  
+	 }  
+	}  
+
+
 Program of accessing final local variable in local inner class
-1.	class localInner3{  
-2.	 private int data=30;//instance variable  
-3.	 void display(){  
-4.	  final int value=50;//local variable must be final  
-5.	  class Local{  
-6.	   void msg(){System.out.println(data+" "+value);}//ok  
-7.	  }  
-8.	  Local l=new Local();  
-9.	  l.msg();  
-10.	 }  
-11.	 public static void main(String args[]){  
-12.	  localInner3 obj=new localInner3();  
-13.	  obj.display();  
-14.	 }  
-15.	}  
+	class localInner3{  
+	 private int data=30;//instance variable  
+	 void display(){  
+	  final int value=50;//local variable must be final  
+	  class Local{  
+	   void msg(){System.out.println(data+" "+value);}//ok  
+	  }  
+	  Local l=new Local();  
+	  l.msg();  
+	 }  
+	 public static void main(String args[]){  
+	  localInner3 obj=new localInner3();  
+	  obj.display();  
+	 }  
+	}  
 4)static nested class
 A static class that is created inside a class is known as static nested class. It cannot access the non-static members.
 •	It can access static data members of outer class including private.
 •	static nested class cannot access non-static (instance) data member or method.
 Program of static nested class that have instance method
-1.	class TestOuter1{  
-2.	  static int data=30;  
-3.	  
-4.	  static class Inner{  
-5.	   void msg(){System.out.println("data is "+data);}  
-6.	  }  
-7.	   
-8.	  public static void main(String args[]){  
-9.	  TestOuter1.Inner obj=new TestOuter1.Inner();  
-10.	  obj.msg();  
-11.	  }  
-12.	}  
+
+	class TestOuter1{  
+	  static int data=30;  
+	  
+	  static class Inner{  
+	   void msg(){System.out.println("data is "+data);}  
+	  }  
+	   
+	  public static void main(String args[]){  
+	  TestOuter1.Inner obj=new TestOuter1.Inner();  
+	  obj.msg();  
+	  }  
+	}  
+
+
 In this example, you need to create the instance of static nested class because it has instance method msg(). But you don't need to create the object of Outer class because nested class is static and static properties, methods or classes can be accessed without object.
 
 Program of static nested class that have static method
-1.	class TestOuter2{  
-2.	  static int data=30;  
-3.	  
-4.	  static class Inner{  
-5.	   static void msg(){System.out.println("data is "+data);}  
-6.	  }  
-7.	   
-8.	  public static void main(String args[]){  
-9.	  TestOuter2.Inner.msg();//no need to create the instance of static nested class  
-10.	  }  
-11.	}  
+
+
+	class TestOuter2{  
+	  static int data=30;  
+	  
+	  static class Inner{  
+	   static void msg(){System.out.println("data is "+data);}  
+	  }  
+	   
+	  public static void main(String args[]){  
+	  TestOuter2.Inner.msg();//no need to create the instance of static nested class  
+	  }  
+	}  
 
 
