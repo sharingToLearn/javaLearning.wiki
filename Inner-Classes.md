@@ -141,7 +141,6 @@ Program of local inner class
 	}  
 
 Rule: Local variable can't be private, public or protected.
-________________________________________
 Rules for Local Inner class
 1) Local inner class cannot be invoked from outside the method.
 2) Local inner class cannot access non-final local variable.
