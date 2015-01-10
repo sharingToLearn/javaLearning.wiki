@@ -97,16 +97,17 @@ Program of annonymous inner class by interface
 	
             interface Eatable{  
 	       void eat();  
-	            }  
-	  
+	            }	  
 	class TestAnnonymousInner1{  
-	 public static void main(String args[]){	   
-	      Eatable e=new Eatable(){  
-	      public void eat(){System.out.println("nice fruits");}  
+	       public static void main(String args[]){	   
+	       Eatable e=new Eatable(){  
+	       public void eat(){System.out.println("nice fruits");}  
 	       };  
 	      e.eat();  
 	    }  
 	}  
+
+
 
 What does the compiler for annonymous inner class created by interface
 It performs two main tasks behind this code:
@@ -124,21 +125,22 @@ A class that is created inside a method is known as local inner class. If you wa
 Program of local inner class
 
 
-	```` java public 
+	
          class LocalInner1{  
-	 private int data=30;//instance variable  
-	   void display(){  
-	    class Local{  
-	     void msg(){System.out.println(data);}  
-	  }  
-	  Local l=new Local();  
+	       private int data=30;//instance variable  
+	       void display(){  
+	          class Local{  
+	           void msg(){System.out.println(data);}  
+	              }  
+	  Local l = new Local();  
 	  l.msg();  
 	 }  
 	 public static void main(String args[]){  
 	 localInner1 obj=new localInner1();  
 	  obj.display();  
 	 }  
-	}  ````
+	}  
+
 
 Rule: Local variable can't be private, public or protected.
 Rules for Local Inner class
