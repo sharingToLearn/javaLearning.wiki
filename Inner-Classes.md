@@ -35,7 +35,7 @@ In this example, we are invoking the method of member inner class from the displ
 	  TestMemberOuter1 obj=new TestMemberOuter1();  
 	  obj.display();  
 	 }  
-	} ```` 
+	}
 Example of member inner class that is invoked outside a class
 In this example, we are invoking the msg() method of Inner class from outside the outer class i.e. Test class. 
 1.	<b><i>//Program of member inner class that is invoked outside a class</i></b>  
