@@ -97,16 +97,14 @@ Program of annonymous inner class by interface
 	
             interface Eatable{  
 	       void eat();  
-	            }
-
-	  
-	class TestAnnonymousInner1{  
-	       public static void main(String args[]){	   
-	       Eatable e=new Eatable(){  
-	       public void eat(){System.out.println("nice fruits");}  
-	                };  
-	                e.eat();  
-	                }  
+	            }	  
+	          class TestAnnonymousInner1{  
+	           public static void main(String args[]){	   
+	           Eatable e=new Eatable(){  
+	            public void eat(){System.out.println("nice fruits");}  
+	                    };  
+	                     e.eat();  
+	                   }  
 	              }  
 
 
@@ -131,17 +129,17 @@ Program of local inner class
          class LocalInner1{  
 	       private int data=30;//instance variable  
 	       void display(){  
-	          class Local{  
-	           void msg(){System.out.println(data);}  
-	              }  
-	  Local l = new Local();  
-	  l.msg();  
-	 }  
-	 public static void main(String args[]){  
-	 localInner1 obj=new localInner1();  
-	  obj.display();  
-	 }  
-	}  
+	               class Local{  
+	                            void msg(){System.out.println(data);}  
+	                            }  
+	                            Local l = new Local();  
+	                            l.msg();  
+	                           }  
+	               public static void main(String args[]){  
+	                        localInner1 obj=new localInner1();  
+	                        obj.display();  
+	                      }  
+	                   }  
 
 
 Rule: Local variable can't be private, public or protected.
