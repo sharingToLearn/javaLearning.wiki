@@ -23,34 +23,31 @@ Example of member inner class that is invoked inside a class
 In this example, we are invoking the method of member inner class from the display method of Outer class.
 
          class TestMemberOuter1{  
-	    private int data=30;  
-	    class Inner{  
-	    void msg(){System.out.println("data is "+data);}  
-	 }  
-	   
-	 void display(){  
-	  Inner in=new Inner();  
-	  in.msg();  
-	 }  
-	 public static void main(String args[]){  
-	  TestMemberOuter1 obj=new TestMemberOuter1();  
-	  obj.display();  
+	       private int data=30;  
+	       class Inner{  
+	       void msg(){System.out.println("data is "+data);}  
+	                  }  	   
+	        void display(){  
+	            Inner in=new Inner();  
+	            in.msg();  
+	                   }  
+	      public static void main(String args[]){  
+	      TestMemberOuter1 obj=new TestMemberOuter1();  
+	      obj.display();  
 	 }  
 	}
 
 Example of member inner class that is invoked outside a class
 In this example, we are invoking the msg() method of Inner class from outside the outer class i.e. Test class. 
-
-
 	<b><i>//Program of member inner class that is invoked outside a class</i></b>  
-	  
+	 
+ 
 	class Outer{  
 	  private int data=30;  
 	  class Inner{  
 	   void msg(){System.out.println("data is"+data);}  
 	  }  
-	}  
-	  
+	}  	  
 	class TestMemberInner{  
 	 public static void main(String args[]){  
 	  Outer obj=new Outer();  
@@ -75,22 +72,22 @@ Program of annonymous inner class by abstract class
 	class TestAnnonymousInner{  
 	 public static void main(String args[]){  
 	  Person p=new Person(){  
-	  void eat(){System.out.println("nice fruits");}  
-	  };  
-	  
-	  p.eat();  
-	 }  
-	}
+	  void eat(){System.out.println("nice fruits");
+                               }  
+	                       };  	  
+	                      p.eat();  
+	                      }  
+	                    }
 
 What happens behind this code?
 
 	  Person p=new Person(){  
-	  void eat(){System.out.println("nice fruits");}  
+	  void eat(){
+                     System.out.println("nice fruits");
+                     }  
 	  };  
 	  
-	 }  
-	}  
-
+	
 1.	A class is created but its name is decided by the compiler which extends the Person class and provides the implementation of the eat() method.
 2.	An object of Annonymous class is created that is reffered by p reference variable of Person type. As you know well that Parent class reference variable can refer the object of Child class.
 Program of annonymous inner class by interface
@@ -115,8 +112,7 @@ It performs two main tasks behind this code:
 	  Eatable p=new Eatable(){  
 	  void eat(){System.out.println("nice fruits");}  
 	  };   
-	 }  
-	}  
+	  
 
 1.	A class is created but its name is decided by the compiler which implements the Eatable interface and provides the implementation of the eat() method.
 2.	An object of Annonymous class is created that is reffered by p reference variable of Eatable type. As you know well that Parent class reference variable can refer the object of Child class.
