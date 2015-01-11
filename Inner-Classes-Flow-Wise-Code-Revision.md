@@ -370,6 +370,8 @@ It is almost the same as Local Inner classes but without a name. It can be done 
 
 
 
+########################################################################################################3
+
 
 
 
