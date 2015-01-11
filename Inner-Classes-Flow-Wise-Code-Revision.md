@@ -275,4 +275,100 @@ Since the action OpenLidOfJar will only be called when we do a displayOlives () 
                               }
 
 
+Notice we have done no changes in the Demo.java class as it does not need know how to open a jar. It is only bothered about displaying the contents. 
+
+Anonymous Class:
+
+It is almost the same as Local Inner classes but without a name. It can be done by extending a class or implementing an interface. 
+
+################# JarOfOlives.jar ###############
+
+            package com.shahbaz.learning.innerclass.memberclasses;
+            import java.util.ArrayList;
+            public class JarOfOlives {
+	           public ArrayList<Olive> jarOfOlives;	
+	           public static final String STORED_PASSWORD ="password";
+
+	          /*-------------------------------------------------------------------------
+	           * Initializer block. Created on object construction only. Basically it is
+	           * called by the constructor after the super() has been called (Either
+	           * explicitly or implicitly). Has access to all member variables unlike
+	           * static blocks
+	           *--------------------------------------------------------------------------*/
+	                  {
+		             System.out.println("Initializing . . . ");
+		             jarOfOlives = new ArrayList<Olive>();
+		             jarOfOlives.add(new Olive("American", "Golden"));
+	                  }
+
+	           public void addOlives(String oliveName, String oliveColor) {
+		                jarOfOlives.add(new Olive(oliveName, oliveColor));
+	                        }
+
+	         public void displayOlives() {
+		
+		/*--------------------------------------------------------------------------
+		 * To dispayOlives we will have to open the jar. But we do no want  outer world
+		 * to know how to open it as they are only bothered about displaying olives.		 
+		 * But we have to  open the jar to display it anyways !!!
+		 *
+		 * This can be done by inner class but here is a more elegant way.
+		 * 
+		 * There are lot of things that  need to opened so we can have an interface/abstract
+                 *class/parent class saying open(). And we can implement/override based on our  needs.
+		 *	  
+		 *--------------------------------------------------------------------------*/
+	
+		  new OpenAnything() {			
+			      @Override
+			      public void open() {
+				     System.out.println("Opening the jar");				
+			                          }
+		                      }.open();;
+		
+		                      for (Olive olive : jarOfOlives) {
+			              System.out.println(olive.oliveName + " ---   " + olive.oliveColor);
+		                                                       }
+	                              }
+
+	/**
+	 * The Olive member class iS unknown to the outer world now. Totally
+	 * encapsulated and can be used by JarOfOlives only.	 
+	 */
+	class Olive {
+		private String oliveName;
+		private String oliveColor;
+
+		public Olive(String oliveName, String oliveColor) {
+			this.oliveColor = oliveColor;
+			this.oliveName = oliveName;
+		}
+
+		public String getOliveName() {
+			return oliveName;
+		}
+
+		public void setOliveName(String oliveName) {
+			this.oliveName = oliveName;
+		}
+
+		public String getOliveColor() {
+			return oliveColor;
+		}
+
+		public void setOliveColor(String oliveColor) {
+			this.oliveColor = oliveColor;
+		}
+
+		@Override
+		public String toString() {
+			return "Olive [oliveName=" + oliveName + ", oliveColor="
+					+ oliveColor + "]";
+		}
+	}
+
+}
+
+
+
 
