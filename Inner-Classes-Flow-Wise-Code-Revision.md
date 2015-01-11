@@ -364,13 +364,13 @@ It is almost the same as Local Inner classes but without a name. It can be done 
 		public String toString() {
 			return "Olive [oliveName=" + oliveName + ", oliveColor="
 					+ oliveColor + "]";
-		}
-	}
-  }
+		                          }
+	                             }
+                     }
 
 
 
-########################################################################################################3
+########################################################################
 
 
 
