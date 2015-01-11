@@ -159,5 +159,120 @@ To do this we will make Olive Class as member of class JarOfOlives
 		                                                 }
 	                                      }
 
+################# Demo.java ###################
+
+
+              package com.shahbaz.learning.innerclass.memberclasses;
+              public class MemberClass {
+	        public static void main(String[] args) {
+		            JarOfOlives jarOfOlives = new JarOfOlives(3, "European", "Green");
+
+		                   for (Olive olive : jarOfOlives.jarOfOlives) {
+			                            System.out.println(olive);
+		                                            }
+	                                             }
+                                         }
+
+
+
+We have totally removed the Olive class right now and moved it inside a JarOfOlives totally encapsulated from outer world. 
+
+Local Inner Class:
+
+We will drill further into the rabbit hole of encapsulation. Local Inner class is defined within a code block and only visible within the code block.
+
+For demonstration we will use the JarOfOlives which after previous refactoring got Olive class as its member variable. We will make a small rule for our application like before displayOlives () we have to open the lid of the jar.
+
+Since the action OpenLidOfJar will only be called when we do a displayOlives () we will encapsulate it so that it is used only by that method. So technically we will make a local class just like local variable inside a method.
+
+
+
+############### JarOfOlives.java ##############
+
+
+            package com.shahbaz.learning.innerclass.memberclasses;
+            import java.util.ArrayList;
+            public class JarOfOlives {
+	            public ArrayList<Olive> jarOfOlives;
+
+	             /*-------------------------------------------------------------------------
+	              * Initializer block. Created on object construction only. Basically it is
+	              * called by the constructor after the super() has been called (Either
+	              * explicitly or implicitly). Has access to all member variables unlike
+	              * static blocks
+	              *--------------------------------------------------------------------------*/
+	                  {
+		             System.out.println("Initializing . . . ");
+		             jarOfOlives = new ArrayList<Olive>();
+		             jarOfOlives.add(new Olive("American", "Golden"));
+	                  }
+
+	                  public void addOlives(String oliveName, String oliveColor) {
+		                          jarOfOlives.add(new Olive(oliveName, oliveColor));
+	                                 }
+
+	                  public void displayOlives() {
+
+		             /*--------------------------------------------------------------------------
+		              * To dispayOlives we will have to open the jar. But we do no want  outer world
+		              * to know how to open it as they are only bothered about displaying olives.
+		              * 
+		              * But we have to  open the jar to display it anyways !!!
+		              * 
+		              * So, we make a local inner class just like local variable.This 
+                              * class by default is private as it cannot be used outside.		 
+		              *--------------------------------------------------------------------------*/
+
+		              class OpenLidOfJar {
+			               public void open() {
+				           System.out.println("Opening the jar");
+			                                  }
+		                                }
+		            /*
+		             * Immediately calling the open method
+		             */
+		                new OpenLidOfJar().open();
+		
+		                   for (Olive olive : jarOfOlives) {
+			             System.out.println(olive.oliveName + " ---   " + olive.oliveColor);
+		                                            }
+	                                            }
+
+	                 /**
+	                  * The Olive member class iS unknown to the outer world now. Totally
+	                  * encapsulated and can be used by JarOfOlives only.  
+	                  */
+	                       class Olive {
+		                   private String oliveName;
+		                   private String oliveColor;
+
+		                   public Olive(String oliveName, String oliveColor) {
+			                                this.oliveColor = oliveColor;
+			                                this.oliveName = oliveName;
+		                                          }
+
+		                   public String getOliveName() {
+			                      return oliveName;
+		                              }
+
+		                   public void setOliveName(String oliveName) {
+			                       this.oliveName = oliveName;
+		                              }
+		                   public String getOliveColor() {
+			                       return oliveColor;
+		                              }
+
+		                   public void setOliveColor(String oliveColor) {
+			                        this.oliveColor = oliveColor;
+		                              }
+
+		                   @Override
+		                   public String toString() {
+			                return "Olive [oliveName=" + oliveName + ", oliveColor="
+					               + oliveColor + "]";
+		                                             }
+	                               }
+                              }
+
 
 
