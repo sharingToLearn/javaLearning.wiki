@@ -69,3 +69,26 @@ Look at the following base classes. We will modify it going further.
 	                                   }
                                   }
 
+
+
+############### Demo.java ##################
+
+
+
+                   package com.shahbaz.learning.innerclass.memberclasses;
+                   public class MemberClass {
+	                    public static void main(String[] args) {
+		                 JarOfOlives jarOfOlives = new JarOfOlives(3, "European", "Green");
+
+		                  for (Olive olive : jarOfOlives.jarOfOlives) {
+			                    System.out.println(olive);
+		                                    }
+	                                       }
+                                            }
+
+
+
+
+Notice that entire application can view the implementation of Olive class and use it. We will now change it such that only JarOfOlives class can use it. Any other part of application will have to go through the JarOfOlives to use the Olive Class.
+To do this we will make Olive Class as member of class JarOfOlives
+
