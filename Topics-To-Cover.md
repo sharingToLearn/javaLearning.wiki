@@ -11,10 +11,14 @@ Java topics to cover
     Java Keywords - Static , Final , volatile, synchronized , transient, this, super etc.
     JVM and Memory Management
     Multithreading and Synchronization
-    Collection Framework
+    Concurrency 
+    Collection Framework Advance
     Java Reflection
     Inner classes
-    Design Patterns-Singleton
+    Design Patterns
+    Analysis of Algorithms
+    
+
 
 
 Spring  topics to cover
