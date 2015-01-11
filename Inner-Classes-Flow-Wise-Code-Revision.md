@@ -36,3 +36,33 @@ Look at the following base classes. We will modify it going further.
                        }
 
 
+####################### Olive.java ############################
+
+             package com.shahbaz.learning.innerclass.memberclasses;
+              public class Olive {
+	                      private String oliveName;
+	                      private String oliveColor;
+
+	                      public Olive(String oliveName, String oliveColor) {
+		                                   this.oliveColor = oliveColor;
+		                                   this.oliveName = oliveName;
+	                                         }
+	                      public String getOliveName() {
+		                          return oliveName;
+	                                  }
+
+	                      public void setOliveName(String oliveName) {
+		                          this.oliveName = oliveName;
+	                                  }
+	                      public String getOliveColor() {
+		                           return oliveColor;
+	                                  }
+	                      public void setOliveColor(String oliveColor) {
+		                            this.oliveColor = oliveColor;
+	                                  }
+	                      @Override
+	                      public String toString() {
+		              return "Olive [oliveName=" + oliveName + ", oliveColor=" + oliveColor+ "]";
+	                                   }
+                                  }
+
