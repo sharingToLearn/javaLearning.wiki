@@ -1,7 +1,9 @@
-Java Inner Class
+Java Inner Class:
+
 It is a class inside another class. To force a data model to follow a hierarchical relationship  
 
-Member Class
+Member Class:
+
 In java we can hide data using private fields. But we can also create member classes which can by ultimate source of encapsulation as it is only visible to the class it is contained in.
 
 Look at the following base classes. We will modify it going further.
