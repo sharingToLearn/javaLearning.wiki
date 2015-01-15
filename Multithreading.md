@@ -23,3 +23,23 @@ Threads are independent, if there occurs exception in one thread, it doesn't aff
 As shown in the above figure, thread is executed inside the process. There is context-switching between the threads. There can be multiple processes inside the OS and one process can have multiple threads.
 Note: At a time one thread is executed only.
 
+
+
+############  Life cycle of thread ###############
+
+The life cycle of the thread in java is controlled by JVM. The java thread states are as follows:
+
+i)New: The thread is in new state if you create an instance of Thread class but before the invocation of start() method. 
+
+ii)Runnable: The thread is in runnable state after invocation of start() method, but the thread scheduler has not selected it to be the running thread. 
+
+
+![Life cycle of thread](http://www.javatpoint.com/images/threadstates.jpg)
+
+
+
+iii)Running: The thread is in running state if the thread scheduler has selected it. 
+
+iv)Non-Runnable (Blocked): This is the state when the thread is still alive, but is currently not eligible to run. 
+
+v)Terminated: A thread is in terminated or dead state when its run() method exits. 
