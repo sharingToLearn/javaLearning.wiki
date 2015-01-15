@@ -43,3 +43,11 @@ iii)Running: The thread is in running state if the thread scheduler has selected
 iv)Non-Runnable (Blocked): This is the state when the thread is still alive, but is currently not eligible to run. 
 
 v)Terminated: A thread is in terminated or dead state when its run() method exits. 
+
+############## Thread Priority ##############
+
+Every Java thread has a priority that helps the operating system determine the order in which threads are scheduled.
+
+Java thread priorities are in the range between **MIN_PRIORITY (a constant of 1) and MAX_PRIORITY (a constant of 10). By default, every thread is given priority NORM_PRIORITY (a constant of 5)**.
+
+Threads with higher priority are more important to a program and should be allocated processor time before lower-priority threads. However, thread priorities cannot guarantee the order in which threads execute and very much platform dependentant.
