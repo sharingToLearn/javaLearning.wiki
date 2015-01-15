@@ -8,3 +8,17 @@ The Java objects created as a result of such thread method calls are allocated o
 
 
 ![JVM memory management for stack and heap](http://a3ab771892fd198a96736e50.javacodegeeks.netdna-cdn.com/wp-content/uploads/2012/12/Java_thread_stack_vs_java_heap.png)
+
+
+
+######### What is Thread in java #############
+
+A thread is a lightweight sub process, a smallest unit of processing. It is a separate path of execution.
+
+Threads are independent, if there occurs exception in one thread, it doesn't affect other threads. It shares a common memory area.
+what is thread in java
+
+![Thread and Process Relation](http://www.javatpoint.com/images/multithreading.JPG)
+
+As shown in the above figure, thread is executed inside the process. There is context-switching between the threads. There can be multiple processes inside the OS and one process can have multiple threads.
+Note: At a time one thread is executed only.
